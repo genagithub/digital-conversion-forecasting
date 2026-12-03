@@ -161,11 +161,11 @@ def update_forecast(slct_var, slct_period):
         X_future[col] = np.clip(mean + random_noise, a_min=0, a_max=None)
         
     forecast = sarimax_model.forecast(steps=slct_period, exog=X_future)
-    df_forecast = pd.DataFrame({"Conversiones Proyectadas": forecast}, index=future_dates)
+    df_forecast = pd.DataFrame({"projected_conversions": forecast}, index=future_dates)
 
     forecasting = px.line(
         df_forecast,
-        y="Conversiones Proyectadas",
+        y="projected_conversions",
         markers=True,
         title=f"Pronóstico de Conversiones Totales del Ecosistema - Próximos {slct_period} Días",
         labels={"index": "Fecha", "Conversiones Proyectadas": "Leads"}
