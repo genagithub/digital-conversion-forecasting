@@ -1,9 +1,9 @@
 ### 📈 Forecasting de conversiones y medición del impacto de pautas digitales
 
 #### 🎯 Contexto del problema de negocio
-El equipo de Marketing digital se enfrenta al desafío constante de maximizar la tasa de conversión de leads, entendidos como el registro de prospectos calificados en entornos volátiles. Ante la falta de visibilidad del éxito de las pautas, las decisiones tácticas y presupuestarias corren el riesgo de asignarse de forma intuitiva o basándose en correlaciones superficiales que comprometen el retorno de la inversión. 
+En entornos digitales volátiles, la falta de visibilidad sobre el rendimiento real de cada pauta lleva a tomar decisiones tácticas intuitivas y dificulta anticipar el volumen de prospectos calificados (leads), provocando desajustes entre la demanda generada y la capacidad operativa del equipo comercial. 
 
-El objetivo es fusionar la precisión de un forecasting de conversiones con el descubrimiento analítico del mix de medios a través del histórico de la serie temporal, de manera que se decodifiquen los patrones temporales ocultos e identifiquen el impacto neto de cada dimensión operativa sobre la conversión final.
+A partir del histórico de campañas digitales, este proyecto combina un diagnóstico de impacto neto por dimensión (canal, tipo de campaña, etc.) con un pronóstico de conversiones a corto y mediano plazo (7 a 30 días). El objetivo es dotar a Marketing y Ventas de una herramienta para detectar desviaciones de metas a tiempo, dimensionar la atención comercial y optimizar la eficiencia de adquisición (CVR, CPA y CPC).
  
 ---
 
@@ -31,4 +31,5 @@ El resultado final es una herramienta interactiva que funciona como un centro de
 ---
 
 #### 📌 Propósito: Impacto estratégico
-- **Maximización de la eficiencia de capital operativo:** Su implementación como un centro de control predictivo y simulador de inversión publicitaria permite a la dirección evaluar el aporte marginal real de cada canal digital y proyectar conversiones futuras antes de comprometer presupuesto en el mercado. Al integrarse en el flujo de análisis comercial, reemplaza la asignación intuitiva por evidencia estadística, esto permite redirigir la pauta hacia los canales y campañas con mayor capacidad de conversión, reduciendo el Costo de Adquisición de Clientes (CAC) y maximizando el Retorno de la Inversión en Marketing (ROMI) sin aumentar el gasto total.
+- **Planificación operativa y control de metas (Pacing):** Su implementación en el flujo de análisis comercial, funciona como un centro de monitoreo que proyecta el volumen esperado de leads (7 a 30 días) para dimensionar la capacidad de atención del equipo de Ventas y detectar desviaciones en las cuotas antes de cerrar el mes. Reemplaza las decisiones intuitivas por evidencia estadística sobre el rendimiento neto de cada canal, campaña, empresa y ubicación, lo que permite ajustar tácticamente la pauta hacia los segmentos de mayor conversión, controlando el Costo por Adquisición (CPA) y maximizando la Tasa de Conversión (CVR) con el mismo presupuesto operativo.
+
