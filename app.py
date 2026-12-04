@@ -124,8 +124,8 @@ def update_forecast(slct_var, slct_period):
     df_positives = df_filtered[df_filtered["Impact"] > 0]
     if not df_positives.empty:
         top_row = df_positives.sort_values(by="Impact", ascending=False).iloc[0]
-        factor_top_text = f"Impulsor principal: {top_row["Category"]}"
-        value_top_text = f"Impacto marginal neto: +{round(top_row["Impact"], 2)} leads/clic"
+        factor_top_text = f"Impulsor principal: {top_row['Category']}"
+        value_top_text = f"Impacto marginal neto: +{round(top_row['Impact'], 2)} leads/clic"
     else:
         factor_top_text = "Impulsor principal: Ningun impacto positivo"
         value_top_text = "Impacto marginal neto: N/A"
