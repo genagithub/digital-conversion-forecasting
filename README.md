@@ -23,13 +23,13 @@ Para resolver la opacidad analítica de las pautas sin caer en el sobreajuste qu
 ---
 
 #### 🚀 Solución analítica: Proyector de conversiones
-El resultado final es una herramienta interactiva que funciona como un centro de control ejecutivo que audita el pasado y simula el futuro a través de tres capacidades estratégicas:
+El resultado final es una aplicación interactiva que funciona como un centro de control ejecutivo que audita el pasado y simula el futuro a través de tres capacidades estratégicas:
 - **Auditoría de atribución neta (mix de medios)**: Traduce los coeficientes estadísticos en un gráfico interactivo de impacto marginal, se revela el peso real de cada variable aislando factores externos y permitiendo identificar de inmediato los verdaderos motores de conversión del negocio.
 - **Desmitificación de canales**: Detecta qué componentes no están moviendo la aguja (como se demostró estadísticamente con el caso de YouTube). Esto permite al equipo redefinir la estrategia de estos canales hacia objetivos de branding o asistencia en el embudo superior, deteniendo la asignación intuitiva de presupuestos de performance.
 - **Simulación de horizontes futuros dinámicos**: Estima el volumen de leads totales bajo escenarios estables de pauta, el gráfico de tendencia futura se complementa con tres tarjetas de control financiero (CPA, CVR y CPC Medios Proyectados), permitiendo a la dirección previsualizar si el escenario simulado mantendrá la eficiencia de costos antes de arriesgar capital en el mercado real.
 
 ---
 
-#### 📌 Propósito: Impacto estratégico
-- **Planificación operativa y control de metas (Pacing):** Su implementación en el flujo de análisis comercial, funciona como un centro de monitoreo que proyecta el volumen esperado de leads (7 a 30 días) para dimensionar la capacidad de atención del equipo de Ventas y detectar desviaciones en las cuotas antes de cerrar el mes. Reemplaza las decisiones intuitivas por evidencia estadística sobre el rendimiento neto de cada canal, campaña, empresa y ubicación, lo que permite ajustar tácticamente la pauta hacia los segmentos de mayor conversión, controlando el Costo por Adquisición (CPA) y maximizando la Tasa de Conversión (CVR) con el mismo presupuesto operativo.
+#### 📌 Propósito: Impacto Directo
+- **Planificación operativa y control de metas (Pacing):** Integrado en el flujo de análisis comercial, funciona como un centro de monitoreo que proyecta el volumen esperado de leads (7 a 30 días) para dimensionar la capacidad de atención del equipo de Ventas y detectar desvíos en las cuotas antes de cerrar el mes. Reemplaza las decisiones intuitivas por evidencia estadística sobre el rendimiento neto de cada canal, campaña, empresa y ubicación, permitiendo reasignar tácticamente la pauta hacia los segmentos de mayor conversión para controlar el CPA y maximizar la CVR con el mismo presupuesto operativo.
 
