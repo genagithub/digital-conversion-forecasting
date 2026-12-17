@@ -22,7 +22,7 @@ Para resolver la opacidad analítica de las pautas sin caer en el sobreajuste qu
 
 ---
 
-#### 🚀 Solución analítica: Proyector de conversiones
+#### 🚀 Solución analítica: Proyector analítico de conversiones
 El resultado final es una aplicación interactiva que funciona como un centro de control ejecutivo que audita el pasado y simula el futuro a través de tres capacidades estratégicas:
 - **Auditoría de atribución neta (mix de medios)**: Traduce los coeficientes estadísticos en un gráfico interactivo de impacto marginal, se revela el peso real de cada variable aislando factores externos y permitiendo identificar de inmediato los verdaderos motores de conversión del negocio.
 - **Desmitificación de canales**: Detecta qué componentes no están moviendo la aguja (como se demostró estadísticamente con el caso de YouTube). Esto permite al equipo redefinir la estrategia de estos canales hacia objetivos de branding o asistencia en el embudo superior, deteniendo la asignación intuitiva de presupuestos de performance.
