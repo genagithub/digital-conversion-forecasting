@@ -30,6 +30,6 @@ El resultado final es una aplicación interactiva que funciona como un centro de
 
 ---
 
-#### 📌 Propósito: Impacto Directo (Discovery)
+#### 📌 Propósito: Impacto directo (Discovery)
 - **Planificación operativa y control de metas (Pacing):** Integrado en el flujo de análisis comercial, funciona como un centro de monitoreo que proyecta el volumen esperado de leads (7 a 30 días) para dimensionar la capacidad de atención del equipo de Ventas y detectar desvíos en las cuotas antes de cerrar el mes. Reemplaza las decisiones intuitivas por evidencia estadística sobre el rendimiento neto de cada canal, campaña, empresa y ubicación, permitiendo reasignar tácticamente la pauta hacia los segmentos de mayor conversión para controlar el CPA y maximizar la CVR con el mismo presupuesto operativo.
 
